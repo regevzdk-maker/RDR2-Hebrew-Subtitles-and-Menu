@@ -1,4 +1,4 @@
-# RDR2-Hebrew-Subtitles-and-Menu
+# RDR2-Hebrew-Subtitles-and-Menus
 A translate Files for Rdr2 II - Hebrew Language
 the Amazing Game : RDR2 in hebrew 
  allows you to replace strings in the single player game.
