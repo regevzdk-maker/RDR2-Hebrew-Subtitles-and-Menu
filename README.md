@@ -1,6 +1,6 @@
 # RDR2-Hebrew-Subtitles-and-Menus
 A translate Files for Rdr2 II - Hebrew Language
-the Amazing Game : RDR2 in hebrew 
+the Amazing Game For Pc : Red Dead Redemption 2 (RDR2) in hebrew 
  allows you to replace strings in the single player game.
 
 based on the addon: RDR 2 - THAI TRANSLATION ZUDRANGMA 7X
